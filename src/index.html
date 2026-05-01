@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DarkByte - Desenvolvimento que Converte</title>
+  <meta name="description"
+    content="A DarkByte é uma empresa de desenvolvimento de software especializada em criar soluções personalizadas para atender às necessidades específicas de cada cliente. Com uma equipe altamente qualificada e experiente, a DarkByte oferece serviços de desenvolvimento de software sob medida, garantindo qualidade, eficiência e inovação em cada projeto. Seja para pequenas startups ou grandes corporações, a DarkByte está comprometida em entregar resultados excepcionais que impulsionam o sucesso dos negócios." />
+  <meta name="keywords"
+    content="DarkByte, desenvolvimento de software, soluções personalizadas, equipe qualificada, inovação, qualidade, eficiência, startups, corporações, resultados excepcionais" />
+  <meta name="author" content="Caleb Lira" />
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <link rel="shortcut icon" href="/app/assets/logo.jpeg" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: "#191970",
+            mood: "#121313",
+          },
+          fontFamily: {
+            orbitron: ["Orbitron", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body>
+  <!-- Seção Home -->
+  <section id="home" class="relative w-full h-screen">
+    <!-- Navbar -->
+    <header class="absolute top-0 w-full z-20 flex justify-between items-center px-6 py-4 text-white">
+      <nav class="navbar" id="nav">
+        <div class="container mx-auto flex items-center justify-between py-4">
+          <div class="flex items-center gap-2 font-bold text-3xl font-bold">
+            <div class="w-10 h-10 flex items-center justify-center rounded-full">
+              <img src="/app/assets/logo.jpeg" alt="Logo"
+                class="rounded-full hover:scale-110 transition-transform duration-300" />
+            </div>
+            <span class="font-bold sm:text-xl md:text-2xl" id="logo"></span>
+          </div>
+
+          <ul class="hidden md:flex space-x-6">
+            <li class="">
+              <a href="#home" class="nav-link text-white font-bold">Home <i class="bi bi-house-door-fill"></i></a>
+            </li>
+            <li class="">
+              <a href="#about" class="nav-link text-white font-bold">Sobre Nós <i class="bi bi-heart-fill"></i></a>
+            </li>
+            <li class="">
+              <a href="#services" class="nav-link text-white font-bold">Serviços <i class="bi bi-gear-fill"></i></a>
+            </li>
+            <li class="">
+              <a href="#feedbacks" class="nav-link text-white font-bold">Feedbacks <i class="bi bi-chat-fill"></i></a>
+            </li>
+            <li class="">
+              <a href="#contact" class="nav-link text-white font-bold">Contato <i class="bi bi-telephone-fill"></i></a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+      <div class="slide"></div>
+      <div class="slide"></div>
+      <div class="slide"></div>
+
+      <div class="absolute inset-0 bg-black/60"></div>
+
+      <div class="relative h-screen grid grid-cols-1 md:grid-cols-2">
+        <div class="flex flex-col justify-center items-start text-white px-12 md:px-20 z-10">
+          <h1 class="fade-in delay-1 text-4xl md:text-6xl font-bold mb-4">
+            DarkByte - Desenvolvimento de Software
+          </h1>
+          <p class="fade-in delay-2 text-lg md:text-2xl mb-8 max-w-xl">
+            Seu projeto não precisa de mais
+            <span class="underline decoration-2 font-bold">tempo</span>,<br />
+            precisa de
+            <span class="underline decoration-2 font-bold">execução.</span>
+          </p>
+          <button class="cta-btn">
+            <a href="/app/page/form.html" target="_self">Fale Conosco</a>
+          </button>
+        </div>
+      </div>
+
+      <div class="scroll-height">
+        <span class="scroll-text">Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marquee">
+      <div class="marquee-item"><span>✦</span> Visibilidade Comercial</div>
+      <div class="marquee-item"><span>✦</span> Código a mão</div>
+      <div class="marquee-item"><span>✦</span> Marketing Digital</div>
+      <div class="marquee-item"><span>✦</span> Branding Estratégico</div>
+      <div class="marquee-item"><span>✦</span> Interface de Usuário</div>
+      <div class="marquee-item"><span>✦</span> Experiências Digitais</div>
+      <div class="marquee-item"><span>✦</span> Identidade Visual</div>
+      <div class="marquee-item"><span>✦</span> UI / UX Design</div>
+      <div class="marquee-item"><span>✦</span> Branding Estratégico</div>
+      <div class="marquee-item"><span>✦</span> Marketing Digital</div>
+      <div class="marquee-item"><span>✦</span> Código a mão</div>
+      <div class="marquee-item"><span>✦</span> Visibilidade Comercial</div>
+    </div>
+  </div>
+
+  <section id="about" class="py-20 max-w-6xl mx-auto px-6">
+    <div class="fadein">
+      <h2 class="relative text-4xl font-bold text-center mb-10 text-white font-orbitron">
+        Quem somos nós?
+        <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 w-32 h-1 bg-midnight"></div>
+      </h2>
+    </div>
+
+    <div class="fadein">
+      <div class="flex flex-col md:grid grid-cols-2 items-center gap-6 p-6">
+        <div
+          class="bg-black p-8 rounded-2xl shadow-lg text-white hover:translate-y-[-5px] transition-transform duration-300 hover:shadow-2xl">
+          <h3 class="text-2xl font-semibold mb-4">
+            Equipe de Desenvolvedores de alta perfomance.
+          </h3>
+          <div class="w-full h-1 bg-midnight mb-0"></div>
+          <p class="mt-4">
+            Criamos soluções modernas focadas em performance, design e
+            crescimento.
+          </p>
+          <p class="">
+            Nosso objetivo é ajudar empresas a se destacarem no digital com
+            tecnologia eficiente.
+          </p>
+        </div>
+        <div
+          class="bg-black p-8 rounded-2xl shadow-lg text-white flex justify-center items-center hover:translate-y-[-5px] transition-transform duration-300 hover:shadow-2xl">
+          <img src="/app/assets/logo.jpeg" alt="Logo"
+            class="relative w-48 h-48 object-contain rounded-2xl shadow-2xl" />
+        </div>
+      </div>
+    </div>
+
+    <div class="fadein">
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 text-center mt-12">
+        <div
+          class="bg-black p-4 rounded-2xl shadow-lg hover:translate-y-[-5px] transition-transform duration-300 hover:shadow-2xl transition">
+          <h2 class="text-4xl text-white counter" data-target="1000" data-suffix="+">
+            0
+          </h2>
+          <p class="text-white mt-2">Usuários</p>
+        </div>
+        <div
+          class="bg-black p-4 rounded-2xl shadow-lg hover:translate-y-[-5px] transition-transform duration-300 hover:shadow-2xl">
+          <h2 class="text-4xl text-white counter" data-target="500" data-suffix="+">
+            0
+          </h2>
+          <p class="text-white mt-2">Projetos</p>
+        </div>
+        <div
+          class="bg-black p-4 rounded-2xl shadow-lg hover:translate-y-[-5px] transition-transform duration-300 hover:shadow-2xl">
+          <h2 class="text-4xl text-white counter" data-target="120" data-suffix="+">
+            0
+          </h2>
+          <p class="text-white mt-2">Clientes</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="py-20 px-10 bg-black border-t border-midnight">
+    <div clas="fadein">
+      <h2 class="relative text-4xl font-bold text-center mb-10 text-white font-orbitron">
+        Nossos Serviços
+        <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 w-32 h-1 bg-midnight"></div>
+      </h2>
+    </div>
+
+    <div class="fadein">
+      <div class="grid grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-6 max-w-6xl mx-auto">
+        <div
+          class="mt-10 group relative bg-[var(--mood)] rounded-xl overflow-hidden transition-all duration-300 border border-gray-500/20 hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(44,20,148,0.2)] hover:border-blue-700/30 before:content-[''] before:absolute before:inset-0 before:bg-gradient-to-br before:from-green-400/5 before:to-blue-500/5 before:opacity-0 before:transition-opacity before:duration-300 before:pointer-events-none hover:before:opacity-100">
+          <div class="relative pb-[56.25%] overflow-hidden">
+            <img src="/app/assets/devweb.webp"
+              class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              loading="lazy" />
+          </div>
+          <div class="p-5 relative z-10">
+            <h3 class="text-xl font-semibold text-white mb-2">
+              Desenvolvimento Web
+            </h3>
+            <p class="text-gray-400 text-sm mb-4">
+              Criamos sites e aplicações web personalizados, responsivos e
+              otimizados para performance, utilizando as mais recentes
+              tecnologias para garantir uma experiência de usuário
+              excepcional.
+            </p>
+            <a href="/app/page/devweb.html" target="_self"
+              class="inline-block text-sm font-medium text-white bg-black p-3 rounded-xl hover:bg-mood transition-colors duration-300">
+              Saiba mais
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 group relative bg-[var(--mood)] rounded-xl overflow-hidden transition-all duration-300 border border-gray-500/20 hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(44,20,148,0.2)] hover:border-blue-700/30 before:content-[''] before:absolute before:inset-0 before:bg-gradient-to-br before:from-green-400/5 before:to-blue-500/5 before:opacity-0 before:transition-opacity before:duration-300 before:pointer-events-none hover:before:opacity-100">
+          <div class="relative pb-[56.25%] overflow-hidden">
+            <img src="/app/assets/devmobile.jpg"
+              class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              loading="lazy" />
+          </div>
+          <div class="p-5 relative z-10">
+            <h3 class="text-xl font-semibold text-white mb-2">
+              Aplicações Mobile
+            </h3>
+            <p class="text-gray-400 text-sm mb-4">
+              Desenvolvemos aplicações móveis para iOS e Android, com
+              interface intuitiva e desempenho otimizado, utilizando
+              tecnologias de ponta para criar experiências de usuário
+              excepcionais.
+            </p>
+            <a href="/app/page/devmobile.html" target="_self"
+              class="inline-block text-sm font-medium text-white bg-black p-3 rounded-xl hover:bg-mood transition-colors duration-300">
+              Saiba mais
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 group relative bg-[var(--mood)] rounded-xl overflow-hidden transition-all duration-300 border border-gray-500/20 hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(44,20,148,0.2)] hover:border-blue-700/30 before:content-[''] before:absolute before:inset-0 before:bg-gradient-to-br before:from-green-400/5 before:to-blue-500/5 before:opacity-0 before:transition-opacity before:duration-300 before:pointer-events-none hover:before:opacity-100">
+          <div class="relative pb-[56.25%] overflow-hidden">
+            <img src="/app/assets/sistemas.webp"
+              class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              loading="lazy" />
+          </div>
+          <div class="p-5 relative z-10">
+            <h3 class="text-xl font-semibold text-white mb-2">
+              Sistemas Personalizados
+            </h3>
+            <p class="text-gray-400 text-sm mb-4">
+              Desenvolvemos sistemas personalizados para atender às
+              necessidades específicas da sua empresa, com foco em eficiência,
+              escalabilidade e experiência do usuário.
+            </p>
+            <a href="/app/page/devsistemas.html" target="_self"
+              class="inline-block text-sm font-medium text-white bg-black p-3 rounded-xl hover:bg-mood transition-colors duration-300">
+              Saiba mais
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedbacks" class="py-20 px-10 bg-mood border-t border-midnight">
+    <div class="fadein">
+      <h2 class="relative text-4xl font-bold text-center mb-10 text-white font-orbitron">
+        FeedBacks
+        <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 w-32 h-1 bg-midnight"></div>
+      </h2>
+    </div>
+
+    <div class="fadein">
+      <div class="grid grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-6 mx-auto max-w-6xl">
+        <div
+          class="group relative overflow-hidden rounded-xl p-6 md:p-7 bg-black border border-gray-600/30 shadow-md transition-all duration-300 [transform:perspective(1000px)_rotateX(0deg)_rotateY(0deg)] hover:-translate-y-1.5 hover:shadow-xl hover:border-midnight/50 space-y-4">
+          <!-- brilho animado -->
+          <div
+            class="pointer-events-none absolute inset-0 before:absolute before:inset-0 before:-left-full before:w-full before:h-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-all before:duration-700 group-hover:before:left-full">
+          </div>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-9 h-9 flex items-center justify-center rounded-full bg-white text-white text-sm transition-transform duration-300 group-hover:scale-110">
+              <i class="bi bi-person text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-white leading-tight">
+                Marina Rocha
+              </h3>
+              <p class="text-sm text-white">CEO, Arara Studio</p>
+            </div>
+          </div>
+          <div class="stars">
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+          </div>
+          <p class="text-sm leading-relaxed text-white">
+            A DarkByte transformou nossa presença digital, entregando um site
+            incrível que impulsionou nosso negócio. A equipe é super
+            profissional e atenciosa, sempre pronta para ajudar. Recomendo
+            muito!
+          </p>
+        </div>
+
+        <div
+          class="group relative overflow-hidden rounded-xl p-6 md:p-7 bg-black border border-gray-600/30 shadow-md transition-all duration-300 [transform:perspective(1000px)_rotateX(0deg)_rotateY(0deg)] hover:-translate-y-1.5 hover:shadow-xl hover:border-midnight/50 space-y-4">
+          <!-- brilho animado -->
+          <div
+            class="pointer-events-none absolute inset-0 before:absolute before:inset-0 before:-left-full before:w-full before:h-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-all before:duration-700 group-hover:before:left-full">
+          </div>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-9 h-9 flex items-center justify-center rounded-full bg-white text-white text-sm transition-transform duration-300 group-hover:scale-110">
+              <i class="bi bi-person text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-white leading-tight">
+                Thiago Costa
+              </h3>
+              <p class="text-sm text-white">Fundador, Verdent CO</p>
+            </div>
+          </div>
+          <div class="stars">
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+          </div>
+          <p class="text-sm leading-relaxed text-white">
+            A DarkByte é simplesmente incrível! Eles criaram um site
+            personalizado para minha empresa que superou todas as minhas
+            expectativas. A equipe é extremamente proativa, sempre pronta para
+            ajudar. Recomendo a DarkByte para qualquer pessoa que queira um
+            site de alta qualidade e desempenho.
+          </p>
+        </div>
+
+        <div
+          class="group relative overflow-hidden rounded-xl p-6 md:p-7 bg-black border border-gray-600/30 shadow-md transition-all duration-300 [transform:perspective(1000px)_rotateX(0deg)_rotateY(0deg)] hover:-translate-y-1.5 hover:shadow-xl hover:border-midnight/50 space-y-4">
+          <!-- brilho animado -->
+          <div
+            class="pointer-events-none absolute inset-0 before:absolute before:inset-0 before:-left-full before:w-full before:h-full before:bg-gradient-to-r before:from-transparent before:via-white/20 before:to-transparent before:transition-all before:duration-700 group-hover:before:left-full">
+          </div>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-9 h-9 flex items-center justify-center rounded-full bg-white text-white text-sm transition-transform duration-300 group-hover:scale-110">
+              <i class="bi bi-person text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-white leading-tight">
+                Brando Almeida
+              </h3>
+              <p class="text-sm text-white">CMO, TechNova</p>
+            </div>
+          </div>
+          <div class="stars">
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+            <i class="bi bi-star-fill text-yellow-400"></i>
+          </div>
+          <p class="text-sm leading-relaxed text-white">
+            O rebranding que fizeram triplicou nosso tráfego e engajamento. O
+            processo foi super colaborativo, e o resultado final é
+            simplesmente incrível. A DarkByte é a melhor escolha para quem
+            quer resultados reais e um site de alta qualidade.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 px-10 bg-black border-t border-midnight/50">
+    <div clas="fadein">
+      <h2 class="relative text-4xl font-bold text-center mb-10 text-white font-orbitron">
+        Nosso Contato
+        <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 w-32 h-1 bg-midnight"></div>
+      </h2>
+    </div>
+
+    <div class="fadein">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- CARD -->
+        <div
+          class="mt-10 w-full bg-[var(--mood)] rounded-lg shadow-lg border border-gray-500/20 hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(44,20,148,0.2)] hover:border-blue-700/30 transition-all duration-300">
+          <!-- Header -->
+          <div class="p-2">
+            <div class="flex items-center">
+              <div class="flex space-x-2">
+                <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+                <span class="w-3 h-3 rounded-full bg-green-500"></span>
+              </div>
+
+              <p class="text-white font-bold text-sm sm:text-base mx-auto pr-10">
+                Comunicação
+              </p>
+            </div>
+          </div>
+
+          <!-- Conteúdo -->
+          <div class="px-2 pb-2">
+            <textarea readonly
+              class="w-full h-64 sm:h-72 md:h-80 bg-[var(--ink)] text-white p-3 rounded-md resize-none focus:outline-none">
+Email: DarkByteof@darkbyte.com
+Twitter: DarkBytee
+LinkedIn: DarkByte DEV
+Suporte: suporte@DarkByte.com
+Financeiro: finança@DarkByte.com
+Whatsapp: +55 11 91234-5678
+Número de Atendimento: (11) 4002-8922
+      </textarea>
+          </div>
+        </div>
+
+        <!-- DUPLICA O CARD -->
+        <div
+          class="mt-10 w-full bg-[var(--mood)] rounded-lg shadow-lg border border-gray-500/20 hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(44,20,148,0.2)] hover:border-blue-700/30 transition-all duration-300">
+          <div class="p-2">
+            <div class="flex items-center">
+              <div class="flex space-x-2">
+                <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+                <span class="w-3 h-3 rounded-full bg-green-500"></span>
+              </div>
+
+              <p class="text-white font-bold text-sm sm:text-base mx-auto pr-10">
+                Localização
+              </p>
+            </div>
+          </div>
+
+          <!-- Conteúdo -->
+          <div class="px-2 pb-2">
+            <textarea readonly
+              class="w-full h-64 sm:h-72 md:h-80 bg-[var(--ink)] text-white p-3 rounded-md resize-none focus:outline-none">
+CEP: 12345-678
+Horário de Atendimento: Segunda a Sexta, das 9h às 18h
+País: Brasil
+Estado: São Paulo
+Cidade: São Paulo
+Endereço: Rua das Flores, 123 - Centro
+
+      </textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black border-t border-midnight/50 py-10">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="mb-6 md:mb-0">
+
+        <div class="flex items-center mb-4 gap-3">
+          <img src="/app/assets/logo.jpeg" alt="Logo Oficial da DarkByte"
+            class=" flex items-center justify-center w-10 h-10 rounded-full mr-1 transition-all duration-300 hover:ring-2 hover:ring-blue-500" />
+          <span class="text-xl font-semibold text-white font-orbitron">DarkByte</span>
+        </div>
+
+        <p class="text-white text-md">
+          Somos uma equipe de profissionais dedicados a criar soluções <br>
+          digitais inovadoras.
+        </p>
+      </div>
+
+      <div class="flex flex-col md:flex-row md:space-x-12">
+        <div class="mb-8 md:mb-0">
+          <h3 class="text-lg font-semibold mb-4 text-white">Links Rápidos</h3>
+          <ul class="space-y-2">
+            <li><a href="#home" class="text-gray-400 hover:text-white transition-colors" data-en="Home"
+                data-pt="Início">Home</a></li>
+            <li><a href="#about" class="text-gray-400 hover:text-white transition-colors" data-en="About"
+                data-pt="Sobre">About</a></li>
+            <li><a href="#certificates" class="text-gray-400 hover:text-white transition-colors" data-en="Certificates"
+                data-pt="Certificados">Certificates</a></li>
+            <li><a href="#projects" class="text-gray-400 hover:text-white transition-colors" data-en="Projects"
+                data-pt="Projetos">Projects</a></li>
+            <li><a href="#skills" class="text-gray-400 hover:text-white transition-colors" data-en="Skills"
+                data-pt="Habilidades">Skills</a></li>
+          </ul>
+        </div>
+      </div>
+
+      
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
