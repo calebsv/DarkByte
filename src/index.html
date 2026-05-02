@@ -38,6 +38,7 @@
     <!-- Navbar -->
     <header class="absolute top-0 w-full z-20 px-6 py-4 text-white">
       <nav class="navbar w-full" id="nav">
+        
         <div class="w-full flex items-center justify-between px-4 md:px-8 mt-5">
           <div class="flex items-center gap-2 font-bold text-3xl">
             <div class="w-10 h-10 flex items-center justify-center rounded-full">
@@ -46,6 +47,12 @@
             </div>
             <span class="font-bold sm:text-xl md:text-3xl" id="logo"></span>
           </div>
+
+          <button id="menu-btn" class="md:hidden flex flex-col justify-center items-center gap-1 z-50">
+  <span class="line w-6 h-0.5 bg-white transition-all duration-300"></span>
+  <span class="line w-6 h-0.5 bg-white transition-all duration-300"></span>
+  <span class="line w-6 h-0.5 bg-white transition-all duration-300"></span>
+</button>
 
           <ul class="hidden md:flex space-x-6">
             <li class="">
@@ -67,6 +74,20 @@
         </div>
       </nav>
     </header>
+
+    <div id="overlay"
+  class="fixed inset-0 bg-black/50 hidden z-40"></div>
+
+<!-- Menu lateral -->
+<div id="mobile-menu"
+  class="fixed top-0 right-0 h-full w-64 bg-black/95 backdrop-blur-md transform translate-x-full transition-transform duration-300 z-50 flex flex-col p-6 space-y-6">
+
+  <a href="#home" class="text-white">Home</a>
+  <a href="#about" class="text-white">Sobre Nós</a>
+  <a href="#services" class="text-white">Serviços</a>
+  <a href="#feedbacks" class="text-white">Feedbacks</a>
+  <a href="#contact" class="text-white">Contato</a>
+</div>
 
     <!-- Hero Section -->
     <div class="hero">
@@ -95,8 +116,9 @@
 
       <div class="scroll-height">
         <span class="scroll-text">Scroll</span>
-        <div class="scroll-line"></div>
+        <i class="bi bi-arrow-down scroll-arrow"></i>
       </div>
+      
     </div>
   </section>
 
@@ -504,7 +526,8 @@ Endereço: Rua das Flores, 123 - Centro
 
     <div class="border-t border-midnight/50 mt-12"></div>
     <p class="text-center text-gray-400 text-sm mt-8">© 2026 DarkByte. Todos os Direitos Reservados</p>
-    <p class="text-center text-gray-400 text-sm mt-2">Desenvolvido por <a href="https://github.com/calebsv" class="text-white">Caleb Lira</a></p>
+    <p class="text-center text-gray-400 text-sm mt-2">Desenvolvido por <a href="https://github.com/calebsv"
+        class="text-white">Caleb Lira</a></p>
   </footer>
 
   <script src="script.js"></script>
