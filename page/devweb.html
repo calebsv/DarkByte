@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevWeb</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: "#191970",
+                        mood: "#121313",
+                        cinza: "#2c2c2c",
+                    },
+                    fontFamily: {
+                        orbitron: ["Orbitron", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+            text-decoration: none;
+            background-color: darkblue;
+            padding: 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            width: 150px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 20px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        a:hover {
+            background-color: var(--mood);
+            transform: scale(1.05);
+        }
+
+        body {
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+        }
+
+        body.loaded {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body class="bg-mood text-white">
+    <div class="container mx-auto px-4 py-8">
+        <h1 class="text-2xl font-bold mb-4 text-center font-orbitron mt-10">Desenvolvimento Web</h1>
+        <p class="text-md mb-6 text-center font-orbitron">No desenvolvimetno web que oferecemos, procuramos sempre
+            desenvolver uma melhor aplicação, seja ela institucional ou de negócios.</p>
+
+        <section class="bg-cinza py-16 text-white mt-10 rounded-lg">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-white font-orbitron">Nossas Tecnologias Utilizadas</h2>
+            </div>
+
+            <div class="relative max-w-6xl mx-auto overflow-hidden">
+
+                <button id="prev"
+                    class="hidden absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-gray-800/70 p-3 rounded-full">
+                    ❮
+                </button>
+
+                <div id="carousel" class="flex gap-6 overflow-x-auto scroll-smooth px-10 no-scrollbar py-5">
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">HTML5</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">CSS3</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">JavaScript </p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">ReactJs</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Next.js</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Vue.js</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Angular</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Tailwind CSS</p>
+                    </div>
+
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">PHP</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Python</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">SQLite</p>
+                    </div>
+
+                </div>
+
+                <!-- Botão direita -->
+                <button id="next"
+                    class="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-gray-800/70 p-3 rounded-full">
+                    ❯
+                </button>
+
+            </div>
+        </section>
+    </div>
+
+    <a href="../index.html">Voltar para a página inicial</a>
+
+    <script>
+        const carousel = document.getElementById("carousel");
+        const next = document.getElementById("next");
+        const prev = document.getElementById("prev");
+
+        next.addEventListener("click", () => {
+            carousel.scrollBy({ left: 250, behavior: "smooth" });
+        });
+
+        prev.addEventListener("click", () => {
+            carousel.scrollBy({ left: -250, behavior: "smooth" });
+        });
+
+        function updateButtons() {
+            if (carousel.scrollLeft > 0) {
+                prev.classList.remove("hidden");
+            } else {
+                prev.classList.add("hidden");
+            }
+
+            if (carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 5) {
+                next.classList.add("hidden");
+            } else {
+                next.classList.remove("hidden");
+            }
+        }
+
+        carousel.addEventListener("scroll", updateButtons);
+
+window.addEventListener("load", () => {
+    updateButtons();
+});
+        window.addEventListener('load', function () {
+            document.body.classList.add('loaded');
+        });
+    </script>
+</body>
+
+</html>

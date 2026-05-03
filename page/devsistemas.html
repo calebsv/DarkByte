@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSistemas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: "#191970",
+                        mood: "#121313",
+                        cinza: "#2c2c2c",
+                    },
+                    fontFamily: {
+                        orbitron: ["Orbitron", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+         a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+            text-decoration: none;
+            background-color: darkblue;
+            padding: 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            width: 150px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 20px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        a:hover {
+            background-color: var(--mood);
+            transform: scale(1.05);
+        }
+
+        body {
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+        }
+
+        body.loaded {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-mood text-white">
+    <h1 class="text-2xl font-bold mb-4 text-center font-orbitron mt-10">Desenvolvimento de Sistemas Unificados</h1>
+    <p class="text-md mb-6 text-center font-orbitron">Desenvolver sistemas unificados é a mesma chamada para automatizar processos e melhorar a eficiência das operações específicas.</p>
+
+
+    <section class="py-16 px-6 text-white mt-10 rounded-lg">
+    <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold font-orbitron">Nossos Pilares</h2>
+        <p class="text-gray-400 mt-2">Tecnologia de ponta para soluções globais</p>
+    </div>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="bg-black p-8 rounded-xl shadow-lg border border-gray-800 hover:-translate-y-2 transition-all duration-300 group">
+            <div class="w-12 h-12 bg-midnight rounded-lg mb-6 flex items-center justify-center group-hover:scale-110 transition-transform">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Alta Performance</h3>
+            <p class="text-gray-400 leading-relaxed">Sistemas otimizados para garantir a melhor velocidade e resposta para o usuário final.</p>
+        </div>
+
+        <div class="bg-black p-8 rounded-xl shadow-lg border border-gray-800 hover:-translate-y-2 transition-all duration-300 group">
+            <div class="w-12 h-12 bg-midnight rounded-lg mb-6 flex items-center justify-center group-hover:scale-110 transition-transform">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Segurança</h3>
+            <p class="text-gray-400 leading-relaxed">Protocolos de criptografia avançados para proteger os dados e a privacidade da sua aplicação.</p>
+        </div>
+
+        <div class="bg-black p-8 rounded-xl shadow-lg border border-gray-800 hover:-translate-y-2 transition-all duration-300 group">
+            <div class="w-12 h-12 bg-midnight rounded-lg mb-6 flex items-center justify-center group-hover:scale-110 transition-transform">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Escalabilidade</h3>
+            <p class="text-gray-400 leading-relaxed">Arquitetura pronta para crescer junto com seu negócio, sem perda de qualidade ou estabilidade.</p>
+        </div>
+
+    </div>
+</section>
+
+<a href="../index.html">Voltar para a página inicial</a>
+
+<script>
+     window.addEventListener('load', function () {
+            document.body.classList.add('loaded');
+        });
+</script>
+
+</body>
+</html>

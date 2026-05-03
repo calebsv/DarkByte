@@ -13,12 +13,23 @@
             --mood: #121313;
         }
 
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             background: linear-gradient(270deg, #000000, #1a1a1a, #2a2a2a);
             background-size: 600% 600%;
             animation: gradientMove 10s ease infinite;
             font-family: 'Rajdhani', sans-serif;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
         }
+
+        body.loaded {
+            opacity: 1;
+        }
+
 
         @keyframes gradientMove {
             0% {
@@ -78,23 +89,7 @@
             box-shadow: 0 0 5px var(--midnight);
         }
 
-        select {
-            width: 100%;
-            padding: 12px;
-            border-radius: 10px;
-            border: 1px solid #333;
-            background: white;
-            color: gray;
-            outline: none;
-            transition: all 0.3s ease;
-            backdrop-filter: blur(5px);
-        }
 
-        select:focus {
-            border-color: #888;
-            box-shadow: 0 0 10px rgba(150, 150, 150, 0.2);
-            transform: scale(1.02);
-        }
 
         .btn-form {
             background-color: var(--midnight);
@@ -118,6 +113,7 @@
             transform: scale(1.05);
             transition: all 0.3s ease;
         }
+
         a {
             display: block;
             text-align: center;
@@ -132,11 +128,89 @@
             margin-left: auto;
             margin-right: auto;
         }
+
         a:hover {
             background-color: var(--mood);
             transform: scale(1.05);
         }
 
+        .dropdown {
+            position: relative;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .dropdown-btn {
+            background: #fff;
+            color: #000;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .dropdown-list {
+            position: absolute;
+            top: 110%;
+            left: 0;
+            width: 100%;
+            background: #fff;
+            color: #000;
+            border-radius: 6px;
+            overflow: hidden;
+            display: none;
+            z-index: 100;
+        }
+
+        .option {
+            padding: 12px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .option:hover {
+            background: #eee;
+        }
+
+        .dropdown.active .dropdown-list {
+            display: block;
+        }
+
+        .dropdown-list {
+            opacity: 0;
+            transform: translateY(-10px);
+            transition: 0.2s;
+        }
+
+        .dropdown.active .dropdown-list {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .option {
+            padding: 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .option:hover {
+            background: #eee;
+            transform: translateX(5px);
+        }
+
+        .arrow {
+            transition: transform 0.3s ease;
+        }
+
+        .dropdown.active .arrow {
+            transform: rotate(180deg);
+        }
+        .selected {
+            font-weight: bold;
+            color:grey;
+        }
     </style>
 </head>
 
@@ -152,13 +226,22 @@
             <label for="email">Email:</label>
             <input type="email" id="email" name="email" placeholder="Digite seu email" class="input">
 
-            <label for="service">Serviço:</label>
-            <select>
-                <option>Escolha o Serviço</option>
-                <option>Dev.Web</option>
-                <option>Dev.Mobile</option>
-                <option>Dev.Sistema</option>
-            </select>
+            <div class="dropdown" id="dropdown">
+
+                <div class="dropdown-btn" id="dropdownBtn">
+                    <span id="selected">Escolha o Serviço</span>
+                    <span class="arrow">▼</span>
+                </div>
+
+                <div class="dropdown-list" id="dropdownList">
+                    <div class="option">Dev Web</div>
+                    <div class="option">Dev Mobile</div>
+                    <div class="option">Dev Sistema</div>
+                </div>
+
+            </div>
+
+            <input type="hidden" name="servico" id="servico">
 
             <label for="message">Mensagem:</label>
             <textarea id="message" name="message" placeholder="Digite sua mensagem"></textarea>
@@ -169,7 +252,7 @@
         </form>
     </div>
 
-    <a href="/app/src/index.html">Voltar para a página inicial</a>
+    <a href="../../index.html">Voltar para a página inicial</a>
 
     <script src="form.js" defer></script>
 </body>

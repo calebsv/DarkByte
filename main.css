@@ -70,23 +70,21 @@ nav.scrolled {
   animation: fade 12s infinite;
 }
 
-/* imagens */
 .slide:nth-child(1) {
-  background-image: url("/app/assets/hero.jpg");
+  background-image: url("./assets/um.jpg");
   animation-delay: 0s;
 }
 
 .slide:nth-child(2) {
-  background-image: url("/app/assets/hero2.jpg");
+  background-image: url("./assets/doius.jpg");
   animation-delay: 4s;
 }
 
 .slide:nth-child(3) {
-  background-image: url("/app/assets/hero3.jpeg");
+  background-image: url("./assets/tres.jpeg");
   animation-delay: 8s;
 }
 
-/* animação */
 @keyframes fade {
   0% {
     opacity: 0;
@@ -105,7 +103,6 @@ nav.scrolled {
   }
 }
 
-/* overlay escuro */
 .overlay {
   position: absolute;
   inset: 0;
@@ -126,13 +123,11 @@ nav.scrolled {
   font-family: "Poppins", sans-serif;
 }
 
-/* Hover */
 .cta-btn:hover {
   transform: translateY(-6px) scale(1.02);
   box-shadow: 0 12px 25px rgba(76, 175, 238, 0.4);
 }
 
-/* Click */
 .cta-btn:active {
   transform: scale(0.97);
   box-shadow: 0 5px 15px rgba(76, 175, 238, 0.3);

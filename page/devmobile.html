@@ -152,14 +152,13 @@
         </section>
     </div>
 
-    <a href="/app/src/index.html">Voltar para a página inicial</a>
+    <a href="../index.html">Voltar para a página inicial</a>
 
     <script>
         const carousel = document.getElementById("carousel");
         const next = document.getElementById("next");
         const prev = document.getElementById("prev");
 
-        // Clique nos botões
         next.addEventListener("click", () => {
             carousel.scrollBy({ left: 250, behavior: "smooth" });
         });
@@ -168,16 +167,13 @@
             carousel.scrollBy({ left: -250, behavior: "smooth" });
         });
 
-        // Função que controla visibilidade
         function updateButtons() {
-            // Se não está no início → mostra botão esquerdo
             if (carousel.scrollLeft > 0) {
                 prev.classList.remove("hidden");
             } else {
                 prev.classList.add("hidden");
             }
 
-            // Se chegou no final → esconde botão direito
             if (carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 5) {
                 next.classList.add("hidden");
             } else {
@@ -185,11 +181,11 @@
             }
         }
 
-        // Atualiza ao rolar
         carousel.addEventListener("scroll", updateButtons);
 
-        // Atualiza ao carregar
-        window.addEventListener("load", updateButtons);
+        window.addEventListener("load", () => {
+    updateButtons();
+});
         window.addEventListener('load', function () {
             document.body.classList.add('loaded');
         });
