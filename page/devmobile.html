@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevMobile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: "#191970",
+                        mood: "#121313",
+                        cinza: "#2c2c2c",
+                    },
+                    fontFamily: {
+                        orbitron: ["Orbitron", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: white;
+            text-decoration: none;
+            background-color: darkblue;
+            padding: 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            width: 150px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 20px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        a:hover {
+            background-color: var(--mood);
+            transform: scale(1.05);
+        }
+        body {
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+        }
+
+        body.loaded {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body class="bg-mood text-white">
+    <div class="container mx-auto px-4 py-8">
+        <h1 class="text-2xl font-bold mb-4 text-center font-orbitron mt-10">Desenvolvimento Mobile</h1>
+        <p class="text-md mb-6 text-center font-orbitron">No nosso serviço de desenvolvimento mobile, procuramos
+            utilizar as melhores ferramentas em prol de soluções inovadoras.</p>
+
+        <section class="bg-cinza py-16 text-white mt-10 rounded-lg">
+            <!-- Título -->
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-white font-orbitron">Nossas Tecnologias Utilizadas</h2>
+            </div>
+
+            <!-- Container do carrossel -->
+            <div class="relative max-w-6xl mx-auto overflow-hidden">
+
+                <!-- Botão esquerda -->
+                <button id="prev"
+                    class="hidden absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-gray-800/70 p-3 rounded-full">
+                    ❮
+                </button>
+
+                <!-- Lista -->
+                <div id="carousel" class="flex gap-6 overflow-x-auto scroll-smooth px-10 no-scrollbar py-5">
+
+                    <!-- CARD -->
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Kotlin</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Java</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Swift</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">React Native</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">C#</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Node.js</p>
+                    </div>
+
+                    <div
+                        class="min-w-[200px] bg-black p-6 rounded-xl shadow-lg text-center hover:-translate-y-2 transition hover:scale-105 hover:shadow-md hover:shadow-midnight">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"
+                            class="w-12 mx-auto mb-4">
+                        <p class="font-semibold">Laravel</p>
+                    </div>
+
+                </div>
+
+                <!-- Botão direita -->
+                <button id="next"
+                    class="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-gray-800/70 p-3 rounded-full">
+                    ❯
+                </button>
+
+            </div>
+        </section>
+    </div>
+
+    <a href="/app/src/index.html">Voltar para a página inicial</a>
+
+    <script>
+        const carousel = document.getElementById("carousel");
+        const next = document.getElementById("next");
+        const prev = document.getElementById("prev");
+
+        // Clique nos botões
+        next.addEventListener("click", () => {
+            carousel.scrollBy({ left: 250, behavior: "smooth" });
+        });
+
+        prev.addEventListener("click", () => {
+            carousel.scrollBy({ left: -250, behavior: "smooth" });
+        });
+
+        // Função que controla visibilidade
+        function updateButtons() {
+            // Se não está no início → mostra botão esquerdo
+            if (carousel.scrollLeft > 0) {
+                prev.classList.remove("hidden");
+            } else {
+                prev.classList.add("hidden");
+            }
+
+            // Se chegou no final → esconde botão direito
+            if (carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 5) {
+                next.classList.add("hidden");
+            } else {
+                next.classList.remove("hidden");
+            }
+        }
+
+        // Atualiza ao rolar
+        carousel.addEventListener("scroll", updateButtons);
+
+        // Atualiza ao carregar
+        window.addEventListener("load", updateButtons);
+        window.addEventListener('load', function () {
+            document.body.classList.add('loaded');
+        });
+    </script>
+</body>
+
+</html>

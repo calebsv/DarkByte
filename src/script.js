@@ -77,3 +77,19 @@ function animateOnScroll() {
 }
 
 window.addEventListener('scroll', animateOnScroll);
+
+const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  const overlay = document.getElementById("overlay");
+
+  btn.addEventListener("click", () => {
+    btn.classList.toggle("active"); // anima o botão
+    menu.classList.toggle("translate-x-full");
+    overlay.classList.toggle("hidden");
+  });
+
+  overlay.addEventListener("click", () => {
+    btn.classList.remove("active");
+    menu.classList.add("translate-x-full");
+    overlay.classList.add("hidden");
+  });

@@ -237,16 +237,25 @@ nav.scrolled {
   gap: 0.5rem;
   animation: fadeUp 0.8s 0.8s ease both;
 }
-.scroll-line {
-  width: 1px;
-  height: 60px;
-  background: linear-gradient(
-    to bottom,
-    var(--mood),
-    var(--midnight),
-    transparent
-  );
-  animation: scrollLine 2s ease-in-out infinite;
+.scroll-arrow {
+  font-size: 24px;
+  color: white;
+  animation: arrowDown 1.5s ease-in-out infinite;
+}
+
+@keyframes arrowDown {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(10px);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 .scroll-text {
   font-size: 0.7rem;
@@ -254,22 +263,15 @@ nav.scrolled {
   text-transform: uppercase;
   color: #ffff;
 }
-@keyframes scrollLine {
-  0% {
-    transform: scaleY(0);
-    transform-origin: top;
-  }
-  50% {
-    transform: scaleY(1);
-    transform-origin: top;
-  }
-  51% {
-    transform: scaleY(1);
-    transform-origin: bottom;
-  }
-  100% {
-    transform: scaleY(0);
-    transform-origin: bottom;
-  }
-}
 
+.active .line:nth-child(1) {
+    transform: rotate(45deg) translateY(8px);
+  }
+
+  .active .line:nth-child(2) {
+    opacity: 0;
+  }
+
+  .active .line:nth-child(3) {
+    transform: rotate(-45deg) translateY(-8px);
+  }
